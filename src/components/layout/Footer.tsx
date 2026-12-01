@@ -6,6 +6,7 @@ import {
   LinkedinLogoIcon,
 } from "@phosphor-icons/react/dist/ssr";
 import { SITE, DISCLAIMER_FOOTER_SENTENCE } from "@/data/content";
+import CurrentYear from "@/components/ui/CurrentYear";
 import { FOOTER_SERVICE_SLUGS, getServiceBySlug } from "@/data/services";
 
 const NAV = [
@@ -54,7 +55,7 @@ export default function Footer() {
             </p>
             <p className="mt-1 text-sm text-white/80">{SITE.firmLicense}</p>
             <p className="mt-1 text-sm text-white/50">
-              © 2026 {SITE.name}. All rights reserved.
+              © <CurrentYear /> {SITE.name}. All rights reserved.
             </p>
           </div>
 
