@@ -21,6 +21,11 @@ Deployed to Vercel. Built from `ADL_Website_Redesign_Prompt.md` (one directory u
 - Service data is in `src/data/services.ts`; pricing in `src/data/packages.ts` (empty by design).
   Verbatim site copy and NAP are in `src/data/content.ts` (items marked `TODO(verbatim)`).
 - Animations: only `transform` + `opacity`; wrap motion in `useReducedMotion()`.
+- `src/app/robots.ts` is the only robots file. Don't add `public/robots.txt`: the route takes
+  precedence and a static copy is never served.
+- The 404 page is `src/app/not-found.tsx` at the app root, because unmatched URLs never enter
+  the `(site)` group. The site chrome (skip link, Nav, Footer) lives in `SiteChrome.tsx`, shared
+  by the `(site)` layout and the 404. Keep the skip link there, since `/accessibility` promises it.
 
 ## Env
 
